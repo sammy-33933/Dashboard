@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasboard</title>
+
+    <link rel="stylesheet" href="dashb.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts/dist/features/drilldown.js"></script>
+  </head>
+</head>
+<body>
+    <div class="grid-box">
+        <header class="header">
+            <div class="manu-icon" onclick="openSidebar()">
+                <span class="material-symbols-outlined">menu</span>
+            </div>
+            <div class="header-left">
+                <span class="material-symbols-outlined">search</span>
+            </div>
+            <div class="hearder-right">
+                <span class="material-symbols-outlined">notifications</span>
+                <span class="material-symbols-outlined">email</span>
+                <span class="material-symbols-outlined">person</span>
+            </div>
+        </header>
+
+        <!--sidebar-->
+        <aside id="sidebar">
+            <div class="sidebar-title">
+                <div class="sidebar-brand">
+                    <span class="material-symbols-outlined">school</span> STUDENHUB
+                </div>
+                <span class="material-symbols-outlined" onclick="closeSidebar()">close</span>
+            </div>
+
+            <ul class="sidebar-list">
+                <li class="sidebar-list-item">
+                    <span class="material-symbols-outlined">dashboard</span> Dashboard
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-symbols-outlined">group</span> Students
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-symbols-outlined">interactive_space</span> Teacher
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-symbols-outlined">book</span> Course
+                </li>
+            </ul>
+        </aside>
+
+        <!--dashboard-->
+        <main class="main-box">
+            <div class="main-title">
+                <h2>DASHBOARD</h2>
+            </div>
+
+            <div class="main-cards">
+
+                <div class="card">
+                    <div class="card-inner">
+                        <h3>STUDENT</h3>
+                        <span class="material-symbols-outlined">group</span>
+                    </div>
+                    <h1>2345</h1>
+                </div>
+
+                <div class="card">
+                    <div class="card-inner">
+                        <h3>TEACHER</h3>
+                        <span class="material-symbols-outlined">interactive_space</span>
+                    </div>
+                    <h1>2345</h1>
+                </div>
+
+                <div class="card">
+                    <div class="card-inner">
+                        <h3>COURSE</h3>
+                        <span class="material-symbols-outlined">book</span>
+                    </div>
+                    <h1>2345</h1>
+                </div>
+
+            </div>
+
+            <div class="chart">
+
+                <div class="chart-card">
+                    <h2 class="chart-title">People</h2>
+                    <div id="bar-chart"></div>
+                </div>
+
+                <div class="chart-card">
+                    <h2 class="chart-title">Students</h2>
+                    <div id="area-chart"></div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <!--Script-->
+    <!--apexchart-->
+    <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/8.9.1/apexcharts.min.js"></script>-->
+    <script src="dash.js"></script>
+</body>
+</html>
